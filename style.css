@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f1a;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  background: #111122;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #00f7ff;
+}
+
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #fff;
+}
+
+nav button {
+  background: none;
+  border: none;
+  color: #00f7ff;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #00f7ff;
+}
+
+.hero h2 {
+  margin: 20px 0;
+  font-weight: normal;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00f7ff;
+  color: #000;
+  text-decoration: none;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-grid span {
+  background: #1b1b2f;
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: 1px solid #00f7ff;
+}
+
+.project-card {
+  background: #1b1b2f;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-left: 4px solid #00f7ff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #00f7ff;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111122;
+}
+
+/* Light Mode */
+.light-mode {
+  background: #f4f4f4;
+  color: #000;
+}
