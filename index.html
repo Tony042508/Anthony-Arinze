@@ -1,92 +1,412 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <title>Anthony Arinze | Web3 Developer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Financial & Data Analyst</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            900: '#0f172a',
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- FontAwesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <style>
+        .glass-card {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.3);
+            box-shadow: 0 10px 30px -10px rgba(14, 165, 233, 0.15);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
 </head>
-<body>
+<body class="bg-brand-950 text-slate-200 font-sans antialiased selection:bg-brand-500 selection:text-white">
 
-  <header>
-    <div class="logo">AA</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <button id="theme-toggle">🌙</button>
-    </nav>
-  </header>
+    <!-- Header Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-brand-950/80 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-xl font-extrabold tracking-tight text-white flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-brand-400 animate-pulse"></span>
+                ALEX<span class="text-brand-400">.ANALYTICS</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-brand-400 transition">About</a>
+                <a href="#credentials" class="hover:text-brand-400 transition">Certificates</a>
+                <a href="#projects" class="hover:text-brand-400 transition">Projects</a>
+                <a href="#experience" class="hover:text-brand-400 transition">Experience</a>
+                <a href="#contact" class="px-5 py-2.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold shadow-lg shadow-brand-500/20 transition">Contact Me</a>
+            </nav>
+        </div>
+    </header>
 
-  <section class="hero">
-    <h1>Anthony Arinze</h1>
-    <h2>Web3 Developer | Frontend Developer | Blockchain Enthusiast | Crypto Trader</h2>
-    <p>Building modern decentralized experiences with performance, precision and clean code.</p>
-    <a href="Anthony_Arinze_CV.pdf" class="btn" download>Download CV</a>
-  </section>
+    <!-- Hero Section (Bento Profile Grid) -->
+    <section id="about" class="pt-32 pb-16 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+            
+            <!-- Bio & Introduction Card -->
+            <div class="lg:col-span-8 glass-card p-8 sm:p-10 rounded-3xl flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        Available for Remote Global Opportunities
+                    </div>
+                    <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
+                        Transforming Raw Data into <span class="gradient-text">Financial Growth</span>
+                    </h1>
+                    <p class="mt-6 text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        I am <strong class="text-white">Alex Morgan</strong>, a Financial & Data Analyst holding a First-Class standard <strong class="text-white">B.Sc. in Finance & Banking (3.97 / 5.0 CGPA)</strong> from the University of Port Harcourt, paired with professional certification in <strong class="text-white">Data Analytics</strong>. Specialized in SQL modeling, Power BI dashboards, Python (Pandas), and trader net-gain analytics.
+                    </p>
+                </div>
+                
+                <div class="flex flex-wrap gap-4 mt-8">
+                    <a href="#projects" class="px-6 py-3.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-semibold transition flex items-center gap-2">
+                        <span>Explore Projects</span>
+                        <i class="fa-solid fa-arrow-down text-xs"></i>
+                    </a>
+                    <a href="#credentials" class="px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold transition flex items-center gap-2">
+                        <i class="fa-solid fa-award text-brand-400"></i>
+                        <span>View Certificates</span>
+                    </a>
+                </div>
+            </div>
 
-  <section id="about">
-    <h3>About Me</h3>
-    <p>
-      I am a passionate Web3-focused developer with experience building scalable,
-      performance-driven applications. I specialize in frontend architecture,
-      blockchain integrations, and trading systems. I have collaborated with
-      leading exchanges including Phemex and Toobit, contributing to growth,
-      strategy, and digital expansion initiatives.
-    </p>
-  </section>
+            <!-- Profile Photo & Quick Stats Card -->
+            <div class="lg:col-span-4 glass-card p-8 rounded-3xl flex flex-col items-center text-center justify-between">
+                <div class="relative group my-4">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-brand-400 to-indigo-500 rounded-full blur opacity-50 group-hover:opacity-100 transition duration-500"></div>
+                    <!-- Replace 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?...' with your real photo path e.g. 'assets/my-photo.jpg' -->
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400" 
+                         alt="Alex Morgan" 
+                         class="relative w-40 h-40 rounded-full object-cover border-2 border-slate-700 shadow-2xl">
+                </div>
 
-  <section id="skills">
-    <h3>Skills</h3>
-    <div class="skill-grid">
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>JavaScript</span>
-      <span>Web3</span>
-      <span>Blockchain</span>
-      <span>Solidity</span>
-      <span>Trading Strategy</span>
-      <span>Technical Analysis</span>
-      <span>React</span>
-      <span>Git</span>
-      <span>UI/UX</span>
-      <span>Market Analysis</span>
+                <div>
+                    <h2 class="text-xl font-bold text-white">Alex Morgan</h2>
+                    <p class="text-sm text-brand-400 font-medium">B.Sc. Finance & Data Analyst</p>
+                </div>
+
+                <!-- Fast Metric Pills -->
+                <div class="w-full grid grid-cols-2 gap-3 mt-6 pt-6 border-t border-slate-800">
+                    <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800/80">
+                        <div class="text-2xl font-extrabold text-white">3.97</div>
+                        <div class="text-xs text-slate-400 mt-1">Uniport CGPA</div>
+                    </div>
+                    <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800/80">
+                        <div class="text-2xl font-extrabold text-brand-400">+40%</div>
+                        <div class="text-xs text-slate-400 mt-1">Community Growth</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Verified Credentials & Certificates Section -->
+    <section id="credentials" class="py-16 px-6 max-w-7xl mx-auto">
+        <div class="flex items-center justify-between mb-10">
+            <div>
+                <h2 class="text-3xl font-extrabold text-white">Verified Qualifications</h2>
+                <p class="text-slate-400 text-sm mt-1">Official academic and technical certifications available for download.</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- B.Sc. Degree Card -->
+            <div class="glass-card p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between group">
+                <div class="flex items-start justify-between">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-500/10 text-brand-400 flex items-center justify-center text-xl font-bold border border-brand-500/20">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Issued 2025</span>
+                </div>
+                
+                <div class="my-6">
+                    <p class="text-xs font-bold text-brand-400 uppercase tracking-wider mb-1">Degree Certificate</p>
+                    <h3 class="text-2xl font-bold text-white">B.Sc. Banking & Finance</h3>
+                    <p class="text-slate-300 text-sm mt-2">University of Port Harcourt • Second Class Honors (Upper Division)</p>
+                    <p class="text-xs text-slate-400 mt-2">Cumulative GPA: <strong>3.97 / 5.00</strong></p>
+                </div>
+
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
+                    <!-- Replace '#' with your actual PDF link e.g. 'files/bsc-degree.pdf' -->
+                    <button onclick="openModal('B.Sc. Banking & Finance Certificate', 'https://images.unsplash.com/photo-1589330694653-aded6fac0244?auto=format&fit=crop&q=80&w=800')" 
+                            class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold rounded-lg border border-slate-700 transition flex items-center gap-2">
+                        <i class="fa-solid fa-eye"></i> Preview Certificate
+                    </button>
+                    <a href="#" download class="px-4 py-2 bg-brand-500/10 hover:bg-brand-500/20 text-brand-400 text-xs font-semibold rounded-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-download"></i> Download PDF
+                    </a>
+                </div>
+            </div>
+
+            <!-- Data Analytics Certificate Card -->
+            <div class="glass-card p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between group">
+                <div class="flex items-start justify-between">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl font-bold border border-indigo-500/20">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <span class="text-xs font-semibold px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Professional</span>
+                </div>
+                
+                <div class="my-6">
+                    <p class="text-xs font-bold text-indigo-400 uppercase tracking-wider mb-1">Technical Credential</p>
+                    <h3 class="text-2xl font-bold text-white">Professional Data Analyst</h3>
+                    <p class="text-slate-300 text-sm mt-2">Specialization in SQL, Power BI, Python (Pandas), Tableau & Advanced Excel</p>
+                    <p class="text-xs text-slate-400 mt-2">Focus: Financial Data Mining & Business Intelligence</p>
+                </div>
+
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-800">
+                    <!-- Replace '#' with your actual PDF link e.g. 'files/data-cert.pdf' -->
+                    <button onclick="openModal('Data Analytics Certificate', 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800')" 
+                            class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold rounded-lg border border-slate-700 transition flex items-center gap-2">
+                        <i class="fa-solid fa-eye"></i> Preview Certificate
+                    </button>
+                    <a href="#" download class="px-4 py-2 bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-400 text-xs font-semibold rounded-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-download"></i> Download PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Projects Showcase Section -->
+    <section id="projects" class="py-16 px-6 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+                <h2 class="text-3xl font-extrabold text-white">Finance & Analytics Projects</h2>
+                <p class="text-slate-400 text-sm mt-1">Real-world data modeling, dashboarding, and financial algorithms.</p>
+            </div>
+            
+            <!-- Dynamic Filter Buttons -->
+            <div class="flex flex-wrap gap-2" id="filter-buttons">
+                <button onclick="filterProjects('all')" class="filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-brand-500 text-white transition">All</button>
+                <button onclick="filterProjects('fintech')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Fintech & Exchange</button>
+                <button onclick="filterProjects('python')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Python & SQL</button>
+                <button onclick="filterProjects('excel')" class="filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">Power BI & Excel</button>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8" id="projects-grid">
+            
+            <!-- Project 1: Exchange Net Gain & Liquidity Dashboard -->
+            <div class="project-card fintech excel glass-card rounded-3xl overflow-hidden flex flex-col group transition duration-300">
+                <div class="relative h-52 overflow-hidden bg-slate-900">
+                    <img src="https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&q=80&w=800" 
+                         alt="Exchange Net Gain Dashboard" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 right-4 px-3 py-1 bg-brand-950/80 backdrop-blur-md text-brand-400 text-xs font-bold rounded-full border border-brand-500/20">Toobit Analytics</span>
+                </div>
+                <div class="p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-brand-400 transition">Exchange Net Gain & Trader Liquidity Dashboard</h3>
+                        <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                            Built an interactive Power BI & SQL reporting system evaluating annual customer growth, net trader profit/loss metrics, and liquidity positions across global trading groups.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">MySQL</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Power BI</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">DAX</span>
+                        </div>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
+                        <span class="text-emerald-400"><i class="fa-solid fa-chart-line"></i> Tracks yearly customer growth</span>
+                        <a href="https://github.com" target="_blank" class="text-brand-400 hover:underline">View Code <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Banking Credit Risk & Loan Default Classifier -->
+            <div class="project-card python glass-card rounded-3xl overflow-hidden flex flex-col group transition duration-300">
+                <div class="relative h-52 overflow-hidden bg-slate-900">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=800" 
+                         alt="Credit Risk Model" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 right-4 px-3 py-1 bg-brand-950/80 backdrop-blur-md text-indigo-400 text-xs font-bold rounded-full border border-indigo-500/20">Banking Risk</span>
+                </div>
+                <div class="p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-indigo-400 transition">Banking Credit Risk & Loan Default Classifier</h3>
+                        <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                            Engineered a Python exploratory analysis and predictive model on 25,000 borrower records to categorize risk profiles using Debt-to-Income ratios and credit history scorecards.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Python</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Pandas</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Tableau</span>
+                        </div>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
+                        <span class="text-emerald-400"><i class="fa-solid fa-shield-halved"></i> 92% Default Risk Precision</span>
+                        <a href="https://github.com" target="_blank" class="text-indigo-400 hover:underline">View Code <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Automated Fintech User Churn & Sentiment Engine -->
+            <div class="project-card fintech python glass-card rounded-3xl overflow-hidden flex flex-col group transition duration-300">
+                <div class="relative h-52 overflow-hidden bg-slate-900">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=800" 
+                         alt="Social Sentiment Engine" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 right-4 px-3 py-1 bg-brand-950/80 backdrop-blur-md text-emerald-400 text-xs font-bold rounded-full border border-emerald-500/20">Growth Ops</span>
+                </div>
+                <div class="p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition">User Retention & Sentiment Tracking Pipeline</h3>
+                        <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                            Built an automated pipeline utilizing social listening API feeds and SQL data structures to monitor user sentiment and track customer referral conversions across campaign cycles.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">MySQL</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">TweetDeck/API</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Excel</span>
+                        </div>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
+                        <span class="text-emerald-400"><i class="fa-solid fa-arrow-up-right-dots"></i> +40% User Activation</span>
+                        <a href="https://github.com" target="_blank" class="text-emerald-400 hover:underline">View Code <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Dynamic 3-Statement Financial Forecasting Model -->
+            <div class="project-card excel glass-card rounded-3xl overflow-hidden flex flex-col group transition duration-300">
+                <div class="relative h-52 overflow-hidden bg-slate-900">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" 
+                         alt="Financial Forecasting Model" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 right-4 px-3 py-1 bg-brand-950/80 backdrop-blur-md text-amber-400 text-xs font-bold rounded-full border border-amber-500/20">Corporate Finance</span>
+                </div>
+                <div class="p-8 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition">3-Statement Financial Model & Valuation</h3>
+                        <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                            Constructed an integrated Income Statement, Balance Sheet, and Cash Flow spreadsheet model with dynamic scenario analysis (Bull, Base, Bear) and DCF valuation sensitivity tables.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Advanced Excel</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">DCF Valuation</span>
+                            <span class="px-2.5 py-1 bg-slate-900 text-slate-400 text-xs rounded-lg border border-slate-800">Financial Modeling</span>
+                        </div>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-800 flex items-center justify-between text-xs font-semibold">
+                        <span class="text-emerald-400"><i class="fa-solid fa-calculator"></i> 5-Year Revenue Forecast</span>
+                        <a href="https://github.com" target="_blank" class="text-amber-400 hover:underline">View Sheet <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certificate Preview Modal Component -->
+    <div id="certModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="glass-card max-w-3xl w-full rounded-3xl overflow-hidden p-6 border border-slate-700 relative animate-scaleUp">
+            <button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-800 text-slate-300 hover:text-white flex items-center justify-center">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <h3 id="modalTitle" class="text-xl font-bold text-white mb-4">Certificate Preview</h3>
+            <div class="w-full h-96 bg-slate-900 rounded-2xl overflow-hidden border border-slate-800">
+                <img id="modalImage" src="" alt="Certificate Preview" class="w-full h-full object-contain">
+            </div>
+        </div>
     </div>
-  </section>
 
-  <section id="projects">
-    <h3>Projects</h3>
-    <div class="project-card">
-      <h4>Web3 Dashboard</h4>
-      <p>Decentralized dashboard for tracking token analytics and on-chain metrics.</p>
-    </div>
+    <!-- Contact & Footer -->
+    <footer id="contact" class="py-20 px-6 max-w-7xl mx-auto border-t border-slate-800/80 text-center">
+        <h2 class="text-3xl font-extrabold text-white">Let's Discuss Opportunities</h2>
+        <p class="text-slate-400 text-sm mt-2 max-w-md mx-auto">Available for remote Financial Data Analyst and Business Intelligence positions worldwide.</p>
+        
+        <div class="flex flex-wrap justify-center gap-4 mt-8">
+            <a href="mailto:alex.morgan@example.com" class="px-6 py-3 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-xl shadow-lg transition">
+                <i class="fa-solid fa-envelope mr-2"></i> Send Email
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl border border-slate-700 transition">
+                <i class="fa-brands fa-linkedin mr-2"></i> LinkedIn
+            </a>
+            <a href="https://github.com" target="_blank" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold rounded-xl border border-slate-700 transition">
+                <i class="fa-brands fa-github mr-2"></i> GitHub
+            </a>
+        </div>
 
-    <div class="project-card">
-      <h4>Crypto Trading Interface</h4>
-      <p>Modern trading UI inspired by professional exchange environments.</p>
-    </div>
+        <p class="text-slate-500 text-xs mt-16">
+            © 2026 Alex Morgan. Built for GitHub Pages.
+        </p>
+    </footer>
 
-    <div class="project-card">
-      <h4>Exchange Growth Campaign</h4>
-      <p>Collaborated with Phemex and Toobit on community expansion and engagement strategies.</p>
-    </div>
-  </section>
+    <!-- Interactivity Script -->
+    <script>
+        // Project Filter Function
+        function filterProjects(category) {
+            const cards = document.querySelectorAll('.project-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            buttons.forEach(btn => btn.classList.remove('bg-brand-500', 'text-white'));
+            buttons.forEach(btn => btn.classList.add('bg-slate-800', 'text-slate-300'));
+            event.target.classList.remove('bg-slate-800', 'text-slate-300');
+            event.target.classList.add('bg-brand-500', 'text-white');
 
-  <section id="contact">
-    <h3>Contact</h3>
-    <form id="contact-form">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </section>
+            cards.forEach(card => {
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
 
-  <footer>
-    <p>© 2026 Anthony Arinze | Built with precision ⚡</p>
-  </footer>
+        // Modal Controls
+        function openModal(title, imageSrc) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalImage').src = imageSrc;
+            document.getElementById('certModal').classList.remove('hidden');
+            document.getElementById('certModal').classList.add('flex');
+        }
 
-  <script src="script.js"></script>
+        function closeModal() {
+            document.getElementById('certModal').classList.add('hidden');
+            document.getElementById('certModal').classList.remove('flex');
+        }
+    </script>
 </body>
 </html>
